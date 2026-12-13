@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 18767fa0bdae6ba4190548d2d5ec30b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6683128324888952513
+    second: coelhoe-idle-trimmed_0
+  - first:
+      213: 3233522897738447849
+    second: coelhoe-idle-trimmed_1
+  - first:
+      213: -7449476147367691694
+    second: coelhoe-idle-trimmed_2
+  - first:
+      213: -6267158382337883362
+    second: coelhoe-idle-trimmed_3
+  - first:
+      213: -8702945901561038326
+    second: coelhoe-idle-trimmed_4
+  - first:
+      213: 4444017054558647372
+    second: coelhoe-idle-trimmed_5
+  - first:
+      213: 6732058703446840308
+    second: coelhoe-idle-trimmed_6
+  - first:
+      213: -1445642448289644393
+    second: coelhoe-idle-trimmed_7
+  - first:
+      213: 7183742449911014381
+    second: coelhoe-idle-trimmed_8
+  - first:
+      213: 5782113290804878476
+    second: coelhoe-idle-trimmed_9
+  - first:
+      213: 3268502936688761239
+    second: coelhoe-idle-trimmed_10
+  - first:
+      213: -6180259687892209216
+    second: coelhoe-idle-trimmed_11
+  - first:
+      213: 8914740945090457793
+    second: coelhoe-idle-trimmed_12
+  - first:
+      213: 7188213357082681531
+    second: coelhoe-idle-trimmed_13
+  - first:
+      213: 5657074891969345707
+    second: coelhoe-idle-trimmed_14
+  - first:
+      213: -9080515972241518301
+    second: coelhoe-idle-trimmed_15
+  - first:
+      213: 8694801252829263114
+    second: coelhoe-idle-trimmed_16
+  - first:
+      213: -749236730484576188
+    second: coelhoe-idle-trimmed_17
+  - first:
+      213: -5569902780811331594
+    second: coelhoe-idle-trimmed_18
+  - first:
+      213: 5255615381772013077
+    second: coelhoe-idle-trimmed_19
+  - first:
+      213: -916695510108773476
+    second: coelhoe-idle-trimmed_20
+  - first:
+      213: -7754143873145540152
+    second: coelhoe-idle-trimmed_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1071
+        width: 79
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3184ae7232c043a0800000000000000
+      internalID: -6683128324888952513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1071
+        width: 79
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebbacc81f7cfdc20800000000000000
+      internalID: 3233522897738447849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1071
+        width: 79
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a3769b9e42e9890800000000000000
+      internalID: -7449476147367691694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1071
+        width: 80
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1383a5f7a49609a0800000000000000
+      internalID: -6267158382337883362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1071
+        width: 79
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a330e00dce83780800000000000000
+      internalID: -8702945901561038326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 815
+        width: 79
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44feb837f15cad30800000000000000
+      internalID: 4444017054558647372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 815
+        width: 80
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3960a09b31d6d50800000000000000
+      internalID: 6732058703446840308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 815
+        width: 80
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79048754adb00fbe0800000000000000
+      internalID: -1445642448289644393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 815
+        width: 80
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de327d472b7c1b360800000000000000
+      internalID: 7183742449911014381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 815
+        width: 81
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c5d7d27613e3050800000000000000
+      internalID: 5782113290804878476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 559
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79997a88a1e0c5d20800000000000000
+      internalID: 3268502936688761239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 559
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1b48bee8e4b3aa0800000000000000
+      internalID: -6180259687892209216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 559
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c03fb048a587bb70800000000000000
+      internalID: 8914740945090457793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 559
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0a1a6a6f9a1c360800000000000000
+      internalID: 7188213357082681531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 559
+        width: 82
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba83d9b44a7f18e40800000000000000
+      internalID: 5657074891969345707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 303
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321984975d68bf180800000000000000
+      internalID: -9080515972241518301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 303
+        width: 81
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0572832ca32aa870800000000000000
+      internalID: 8694801252829263114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 303
+        width: 81
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440bacac92d2a95f0800000000000000
+      internalID: -749236730484576188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 303
+        width: 81
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7b7447eeab3b2b0800000000000000
+      internalID: -5569902780811331594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 303
+        width: 80
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e89922852bfe840800000000000000
+      internalID: 5255615381772013077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 47
+        width: 80
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9365c85a4e3743f0800000000000000
+      internalID: -916695510108773476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-idle-trimmed_21
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 47
+        width: 80
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c173e70b3fb36490800000000000000
+      internalID: -7754143873145540152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      coelhoe-idle-trimmed_0: -6683128324888952513
+      coelhoe-idle-trimmed_1: 3233522897738447849
+      coelhoe-idle-trimmed_10: 3268502936688761239
+      coelhoe-idle-trimmed_11: -6180259687892209216
+      coelhoe-idle-trimmed_12: 8914740945090457793
+      coelhoe-idle-trimmed_13: 7188213357082681531
+      coelhoe-idle-trimmed_14: 5657074891969345707
+      coelhoe-idle-trimmed_15: -9080515972241518301
+      coelhoe-idle-trimmed_16: 8694801252829263114
+      coelhoe-idle-trimmed_17: -749236730484576188
+      coelhoe-idle-trimmed_18: -5569902780811331594
+      coelhoe-idle-trimmed_19: 5255615381772013077
+      coelhoe-idle-trimmed_2: -7449476147367691694
+      coelhoe-idle-trimmed_20: -916695510108773476
+      coelhoe-idle-trimmed_21: -7754143873145540152
+      coelhoe-idle-trimmed_3: -6267158382337883362
+      coelhoe-idle-trimmed_4: -8702945901561038326
+      coelhoe-idle-trimmed_5: 4444017054558647372
+      coelhoe-idle-trimmed_6: 6732058703446840308
+      coelhoe-idle-trimmed_7: -1445642448289644393
+      coelhoe-idle-trimmed_8: 7183742449911014381
+      coelhoe-idle-trimmed_9: 5782113290804878476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

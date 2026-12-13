@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 5d9e4642cb134404c9598e8e255a96ce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7711002119161290915
+    second: luna-idle-trimmed_0
+  - first:
+      213: 6412196764217603895
+    second: luna-idle-trimmed_1
+  - first:
+      213: -6364822844619982396
+    second: luna-idle-trimmed_2
+  - first:
+      213: -8984845428042834125
+    second: luna-idle-trimmed_3
+  - first:
+      213: -5165165710776833639
+    second: luna-idle-trimmed_4
+  - first:
+      213: 2355115098264112713
+    second: luna-idle-trimmed_5
+  - first:
+      213: 4629769260750795693
+    second: luna-idle-trimmed_6
+  - first:
+      213: -6255009599464321498
+    second: luna-idle-trimmed_7
+  - first:
+      213: 2854976647939979617
+    second: luna-idle-trimmed_8
+  - first:
+      213: -7833233437903620742
+    second: luna-idle-trimmed_9
+  - first:
+      213: 2946927775236964700
+    second: luna-idle-trimmed_10
+  - first:
+      213: -1768774403494893301
+    second: luna-idle-trimmed_11
+  - first:
+      213: -817638735221116058
+    second: luna-idle-trimmed_12
+  - first:
+      213: -1295811187743169408
+    second: luna-idle-trimmed_13
+  - first:
+      213: -7105185539699095884
+    second: luna-idle-trimmed_14
+  - first:
+      213: -5767642592197152977
+    second: luna-idle-trimmed_15
+  - first:
+      213: 3220526069507682563
+    second: luna-idle-trimmed_16
+  - first:
+      213: 6017669444739419408
+    second: luna-idle-trimmed_17
+  - first:
+      213: 7847026466225770118
+    second: luna-idle-trimmed_18
+  - first:
+      213: 6208619525232392389
+    second: luna-idle-trimmed_19
+  - first:
+      213: -8272112729417503564
+    second: luna-idle-trimmed_20
+  - first:
+      213: 5716478207540163948
+    second: luna-idle-trimmed_21
+  - first:
+      213: -7309387242020676840
+    second: luna-idle-trimmed_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: luna-idle-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1065
+        width: 105
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0a4ee929bf20b60800000000000000
+      internalID: 7711002119161290915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1065
+        width: 104
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7377919dbf2bcf850800000000000000
+      internalID: 6412196764217603895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1065
+        width: 105
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c97228585b9ba7a0800000000000000
+      internalID: -6364822844619982396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1065
+        width: 105
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fd6bbdfaa6f4380800000000000000
+      internalID: -8984845428042834125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1066
+        width: 105
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9996e1bf625a158b0800000000000000
+      internalID: -5165165710776833639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 809
+        width: 107
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e013534bc0fa020800000000000000
+      internalID: 2355115098264112713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 809
+        width: 108
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3f213fc9e304040800000000000000
+      internalID: 4629769260750795693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 809
+        width: 107
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e4545e8edb139a0800000000000000
+      internalID: -6255009599464321498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 810
+        width: 109
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1697f7e822aee9720800000000000000
+      internalID: 2854976647939979617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 809
+        width: 110
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75fa03c0b3ca4390800000000000000
+      internalID: -7833233437903620742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 553
+        width: 111
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c514bb5b23795e820800000000000000
+      internalID: 2946927775236964700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 553
+        width: 111
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0922e72d0d0477e0800000000000000
+      internalID: -1768774403494893301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 553
+        width: 111
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663bb8007e927a4f0800000000000000
+      internalID: -817638735221116058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 553
+        width: 112
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084679a179a540ee0800000000000000
+      internalID: -1295811187743169408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 553
+        width: 112
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64ef2856f456d90800000000000000
+      internalID: -7105185539699095884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 297
+        width: 110
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2feca4ee9735ffa0800000000000000
+      internalID: -5767642592197152977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 298
+        width: 109
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301f3eaa56b91bc20800000000000000
+      internalID: 3220526069507682563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 298
+        width: 107
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d4a6d1a7e038350800000000000000
+      internalID: 6017669444739419408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 297
+        width: 106
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec976eefc36ec60800000000000000
+      internalID: 7847026466225770118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 297
+        width: 105
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8f7034092792650800000000000000
+      internalID: 6208619525232392389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_20
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 41
+        width: 105
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc2515dc4d833d80800000000000000
+      internalID: -8272112729417503564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_21
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 41
+        width: 105
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6571be74a2055f40800000000000000
+      internalID: 5716478207540163948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-idle-trimmed_22
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 41
+        width: 105
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bd599b707df8a90800000000000000
+      internalID: -7309387242020676840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      luna-idle-trimmed_0: 7711002119161290915
+      luna-idle-trimmed_1: 6412196764217603895
+      luna-idle-trimmed_10: 2946927775236964700
+      luna-idle-trimmed_11: -1768774403494893301
+      luna-idle-trimmed_12: -817638735221116058
+      luna-idle-trimmed_13: -1295811187743169408
+      luna-idle-trimmed_14: -7105185539699095884
+      luna-idle-trimmed_15: -5767642592197152977
+      luna-idle-trimmed_16: 3220526069507682563
+      luna-idle-trimmed_17: 6017669444739419408
+      luna-idle-trimmed_18: 7847026466225770118
+      luna-idle-trimmed_19: 6208619525232392389
+      luna-idle-trimmed_2: -6364822844619982396
+      luna-idle-trimmed_20: -8272112729417503564
+      luna-idle-trimmed_21: 5716478207540163948
+      luna-idle-trimmed_22: -7309387242020676840
+      luna-idle-trimmed_3: -8984845428042834125
+      luna-idle-trimmed_4: -5165165710776833639
+      luna-idle-trimmed_5: 2355115098264112713
+      luna-idle-trimmed_6: 4629769260750795693
+      luna-idle-trimmed_7: -6255009599464321498
+      luna-idle-trimmed_8: 2854976647939979617
+      luna-idle-trimmed_9: -7833233437903620742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

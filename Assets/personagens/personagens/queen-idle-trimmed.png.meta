@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 6e14fff80a474c542a0d147e8c20f204
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5842384813460581216
+    second: queen-idle-trimmed_0
+  - first:
+      213: -5227620573985556198
+    second: queen-idle-trimmed_1
+  - first:
+      213: 4065044758133112746
+    second: queen-idle-trimmed_2
+  - first:
+      213: 2940918218658111375
+    second: queen-idle-trimmed_3
+  - first:
+      213: -5489115069289220640
+    second: queen-idle-trimmed_4
+  - first:
+      213: -3289223839432983138
+    second: queen-idle-trimmed_5
+  - first:
+      213: -566142647911541823
+    second: queen-idle-trimmed_6
+  - first:
+      213: 7311679054280191023
+    second: queen-idle-trimmed_7
+  - first:
+      213: -4523108441995386326
+    second: queen-idle-trimmed_8
+  - first:
+      213: -7377463253925843359
+    second: queen-idle-trimmed_9
+  - first:
+      213: 7241651321469378819
+    second: queen-idle-trimmed_10
+  - first:
+      213: -9073740414582900418
+    second: queen-idle-trimmed_11
+  - first:
+      213: -2532549320763348782
+    second: queen-idle-trimmed_12
+  - first:
+      213: -2795966201599451376
+    second: queen-idle-trimmed_13
+  - first:
+      213: 344389179857302636
+    second: queen-idle-trimmed_14
+  - first:
+      213: 2274171918375853509
+    second: queen-idle-trimmed_15
+  - first:
+      213: -6731315714296658827
+    second: queen-idle-trimmed_16
+  - first:
+      213: 5264026898081676846
+    second: queen-idle-trimmed_17
+  - first:
+      213: 4115654971170161327
+    second: queen-idle-trimmed_18
+  - first:
+      213: -114910750019679624
+    second: queen-idle-trimmed_19
+  - first:
+      213: 5996600583695254569
+    second: queen-idle-trimmed_20
+  - first:
+      213: -5245099893757485152
+    second: queen-idle-trimmed_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: queen-idle-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1043
+        width: 180
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a49b8867fdabeea0800000000000000
+      internalID: -5842384813460581216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1042
+        width: 180
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19311bf8c2c377b0800000000000000
+      internalID: -5227620573985556198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1042
+        width: 180
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf76948ba0f96830800000000000000
+      internalID: 4065044758133112746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1042
+        width: 181
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f5798c98d30d820800000000000000
+      internalID: 2940918218658111375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1043
+        width: 180
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5b5c35deeb2d3b0800000000000000
+      internalID: -5489115069289220640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 787
+        width: 180
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9db9d758545a52d0800000000000000
+      internalID: -3289223839432983138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 786
+        width: 180
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c39803e248a428f0800000000000000
+      internalID: -566142647911541823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 786
+        width: 180
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ce8066c5d487560800000000000000
+      internalID: 7311679054280191023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 786
+        width: 180
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a226b4226d0ba31c0800000000000000
+      internalID: -4523108441995386326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 786
+        width: 181
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ea04e024cfd9990800000000000000
+      internalID: -7377463253925843359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 530
+        width: 181
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301ab6b42838f7460800000000000000
+      internalID: 7241651321469378819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 530
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e393eacea29931280800000000000000
+      internalID: -9073740414582900418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 530
+        width: 183
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d86ebf8fc39adcd0800000000000000
+      internalID: -2532549320763348782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 531
+        width: 181
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f9aa5ad8bb239d0800000000000000
+      internalID: -2795966201599451376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 530
+        width: 181
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64f1e9622487c400800000000000000
+      internalID: 344389179857302636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 274
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd16f88f4b7f8f10800000000000000
+      internalID: 2274171918375853509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 274
+        width: 181
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574c75a95009592a0800000000000000
+      internalID: -6731315714296658827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 274
+        width: 181
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e7244e2949d0940800000000000000
+      internalID: 5264026898081676846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 274
+        width: 181
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa20baef36ebd1930800000000000000
+      internalID: 4115654971170161327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 274
+        width: 180
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a043c1841c76ef0800000000000000
+      internalID: -114910750019679624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 18
+        width: 180
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9244e03a574383350800000000000000
+      internalID: 5996600583695254569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-idle-trimmed_21
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 18
+        width: 180
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af5525bf69a537b0800000000000000
+      internalID: -5245099893757485152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      queen-idle-trimmed_0: -5842384813460581216
+      queen-idle-trimmed_1: -5227620573985556198
+      queen-idle-trimmed_10: 7241651321469378819
+      queen-idle-trimmed_11: -9073740414582900418
+      queen-idle-trimmed_12: -2532549320763348782
+      queen-idle-trimmed_13: -2795966201599451376
+      queen-idle-trimmed_14: 344389179857302636
+      queen-idle-trimmed_15: 2274171918375853509
+      queen-idle-trimmed_16: -6731315714296658827
+      queen-idle-trimmed_17: 5264026898081676846
+      queen-idle-trimmed_18: 4115654971170161327
+      queen-idle-trimmed_19: -114910750019679624
+      queen-idle-trimmed_2: 4065044758133112746
+      queen-idle-trimmed_20: 5996600583695254569
+      queen-idle-trimmed_21: -5245099893757485152
+      queen-idle-trimmed_3: 2940918218658111375
+      queen-idle-trimmed_4: -5489115069289220640
+      queen-idle-trimmed_5: -3289223839432983138
+      queen-idle-trimmed_6: -566142647911541823
+      queen-idle-trimmed_7: 7311679054280191023
+      queen-idle-trimmed_8: -4523108441995386326
+      queen-idle-trimmed_9: -7377463253925843359
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

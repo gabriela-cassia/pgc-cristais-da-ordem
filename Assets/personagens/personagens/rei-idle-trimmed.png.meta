@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: da60fd8e11ae40347ab51c0ba2a97f6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2088019320486494607
+    second: rei-idle-trimmed_0
+  - first:
+      213: 5989671312952875753
+    second: rei-idle-trimmed_1
+  - first:
+      213: 1691581213993891304
+    second: rei-idle-trimmed_2
+  - first:
+      213: 3383498014044718725
+    second: rei-idle-trimmed_3
+  - first:
+      213: 7687573498573979356
+    second: rei-idle-trimmed_4
+  - first:
+      213: -4499613452808074900
+    second: rei-idle-trimmed_5
+  - first:
+      213: -8181266324492583533
+    second: rei-idle-trimmed_6
+  - first:
+      213: 3728127962304580857
+    second: rei-idle-trimmed_7
+  - first:
+      213: -6741709608020120597
+    second: rei-idle-trimmed_8
+  - first:
+      213: -3295256201524983117
+    second: rei-idle-trimmed_9
+  - first:
+      213: 6001198724627442391
+    second: rei-idle-trimmed_10
+  - first:
+      213: 5222021450942573907
+    second: rei-idle-trimmed_11
+  - first:
+      213: -6319794532452287232
+    second: rei-idle-trimmed_12
+  - first:
+      213: 8254938315241834081
+    second: rei-idle-trimmed_13
+  - first:
+      213: -4354252132583677439
+    second: rei-idle-trimmed_14
+  - first:
+      213: 2789988987066703989
+    second: rei-idle-trimmed_15
+  - first:
+      213: -2556351300476608297
+    second: rei-idle-trimmed_16
+  - first:
+      213: -4552099811112928645
+    second: rei-idle-trimmed_17
+  - first:
+      213: 2820372663557681924
+    second: rei-idle-trimmed_18
+  - first:
+      213: 25046728552179699
+    second: rei-idle-trimmed_19
+  - first:
+      213: -482022323338299985
+    second: rei-idle-trimmed_20
+  - first:
+      213: 479315097641183383
+    second: rei-idle-trimmed_21
+  - first:
+      213: 8953674780116178243
+    second: rei-idle-trimmed_22
+  - first:
+      213: -4057723082835891265
+    second: rei-idle-trimmed_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rei-idle-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1061
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8100c952822afc10800000000000000
+      internalID: 2088019320486494607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1061
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea57e113569f1350800000000000000
+      internalID: 5989671312952875753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1061
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e574d8d624b97710800000000000000
+      internalID: 1691581213993891304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1061
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5860069648994fe20800000000000000
+      internalID: 3383498014044718725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1061
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde753fcd5fbfaa60800000000000000
+      internalID: 7687573498573979356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 805
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c694ec697692e81c0800000000000000
+      internalID: -4499613452808074900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 805
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39df0c3cf9d467e80800000000000000
+      internalID: -8181266324492583533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 805
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc8d5611a8fcb330800000000000000
+      internalID: 3728127962304580857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 805
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb6f13a4d2a072a0800000000000000
+      internalID: -6741709608020120597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 805
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba433891f5e442d0800000000000000
+      internalID: -3295256201524983117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 549
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da22ffb17a884350800000000000000
+      internalID: 6001198724627442391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 549
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35de6e897d8587840800000000000000
+      internalID: 5222021450942573907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 549
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00db9bf3b549b48a0800000000000000
+      internalID: -6319794532452287232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 549
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16640c249ae6f8270800000000000000
+      internalID: 8254938315241834081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 549
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102ecd651c69293c0800000000000000
+      internalID: -4354252132583677439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 293
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570ec55a33808b620800000000000000
+      internalID: 2789988987066703989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 293
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ebfd4904068cd0800000000000000
+      internalID: -2556351300476608297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 293
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7abd700751b3d0c0800000000000000
+      internalID: -4552099811112928645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 293
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403f3999ef9f32720800000000000000
+      internalID: 2820372663557681924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 293
+        width: 159
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7632eeddbf85000800000000000000
+      internalID: 25046728552179699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_20
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 37
+        width: 159
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5bc9330438f49f0800000000000000
+      internalID: -482022323338299985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_21
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 37
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7986262ba8ed6a600800000000000000
+      internalID: 479315097641183383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_22
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 37
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345d23f16c7d14c70800000000000000
+      internalID: 8953674780116178243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-idle-trimmed_23
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 37
+        width: 159
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe9aada5210b7c0800000000000000
+      internalID: -4057723082835891265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rei-idle-trimmed_0: 2088019320486494607
+      rei-idle-trimmed_1: 5989671312952875753
+      rei-idle-trimmed_10: 6001198724627442391
+      rei-idle-trimmed_11: 5222021450942573907
+      rei-idle-trimmed_12: -6319794532452287232
+      rei-idle-trimmed_13: 8254938315241834081
+      rei-idle-trimmed_14: -4354252132583677439
+      rei-idle-trimmed_15: 2789988987066703989
+      rei-idle-trimmed_16: -2556351300476608297
+      rei-idle-trimmed_17: -4552099811112928645
+      rei-idle-trimmed_18: 2820372663557681924
+      rei-idle-trimmed_19: 25046728552179699
+      rei-idle-trimmed_2: 1691581213993891304
+      rei-idle-trimmed_20: -482022323338299985
+      rei-idle-trimmed_21: 479315097641183383
+      rei-idle-trimmed_22: 8953674780116178243
+      rei-idle-trimmed_23: -4057723082835891265
+      rei-idle-trimmed_3: 3383498014044718725
+      rei-idle-trimmed_4: 7687573498573979356
+      rei-idle-trimmed_5: -4499613452808074900
+      rei-idle-trimmed_6: -8181266324492583533
+      rei-idle-trimmed_7: 3728127962304580857
+      rei-idle-trimmed_8: -6741709608020120597
+      rei-idle-trimmed_9: -3295256201524983117
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 112bbffa0377d9846863e17cb984dfdc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3720871279979133187
+    second: luna-walk-trimmed_0
+  - first:
+      213: -306542615544784807
+    second: luna-walk-trimmed_1
+  - first:
+      213: -9024829303277542971
+    second: luna-walk-trimmed_2
+  - first:
+      213: -9164282380855046360
+    second: luna-walk-trimmed_3
+  - first:
+      213: 4610210092465727681
+    second: luna-walk-trimmed_4
+  - first:
+      213: -918058011916989396
+    second: luna-walk-trimmed_5
+  - first:
+      213: -6418257539439437242
+    second: luna-walk-trimmed_6
+  - first:
+      213: 3201624830994948962
+    second: luna-walk-trimmed_7
+  - first:
+      213: 3233867817943087824
+    second: luna-walk-trimmed_8
+  - first:
+      213: -6568087843088826473
+    second: luna-walk-trimmed_9
+  - first:
+      213: -1998091423041171027
+    second: luna-walk-trimmed_10
+  - first:
+      213: 6559995509462007431
+    second: luna-walk-trimmed_11
+  - first:
+      213: 3534849296004958700
+    second: luna-walk-trimmed_12
+  - first:
+      213: 6696079206989653866
+    second: luna-walk-trimmed_13
+  - first:
+      213: -4101778397056493613
+    second: luna-walk-trimmed_14
+  - first:
+      213: 3933559611987873191
+    second: luna-walk-trimmed_15
+  - first:
+      213: -4767553967524222773
+    second: luna-walk-trimmed_16
+  - first:
+      213: 5048692494003174120
+    second: luna-walk-trimmed_17
+  - first:
+      213: -4549304102784574476
+    second: luna-walk-trimmed_18
+  - first:
+      213: -6360231821753171186
+    second: luna-walk-trimmed_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: luna-walk-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 807
+        width: 143
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309fb1217b033a330800000000000000
+      internalID: 3720871279979133187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 807
+        width: 139
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9581fe38d11febbf0800000000000000
+      internalID: -306542615544784807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 808
+        width: 126
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c12b93709d51c280800000000000000
+      internalID: -9024829303277542971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 808
+        width: 125
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f83c3aabde1d080800000000000000
+      internalID: -9164282380855046360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 808
+        width: 127
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8275537a1caff30800000000000000
+      internalID: 4610210092465727681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 551
+        width: 139
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c8c7c2a176243f0800000000000000
+      internalID: -918058011916989396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 551
+        width: 138
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a5db4f5c4cde6a0800000000000000
+      internalID: -6418257539439437242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 551
+        width: 126
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263268322d47e6c20800000000000000
+      internalID: 3201624830994948962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 551
+        width: 126
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dab01b85a101ec20800000000000000
+      internalID: 3233867817943087824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 551
+        width: 129
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ff02be7e679d4a0800000000000000
+      internalID: -6568087843088826473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 295
+        width: 144
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da150e4ef6a5544e0800000000000000
+      internalID: -1998091423041171027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 296
+        width: 135
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ef3a5d829c90b50800000000000000
+      internalID: 6559995509462007431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 296
+        width: 126
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce94aeec4be4e0130800000000000000
+      internalID: 3534849296004958700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 296
+        width: 126
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a676f78bf804dec50800000000000000
+      internalID: 6696079206989653866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 296
+        width: 130
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d79310b74e8317c0800000000000000
+      internalID: -4101778397056493613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 40
+        width: 144
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad4c5f40afc69630800000000000000
+      internalID: 3933559611987873191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 39
+        width: 134
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8e6361dee36ddb0800000000000000
+      internalID: -4767553967524222773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 39
+        width: 126
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea7d3df21f801640800000000000000
+      internalID: 5048692494003174120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 39
+        width: 126
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb5c429500add0c0800000000000000
+      internalID: -4549304102784574476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-walk-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 39
+        width: 139
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0344472bdaebb7a0800000000000000
+      internalID: -6360231821753171186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      luna-walk-trimmed_0: 3720871279979133187
+      luna-walk-trimmed_1: -306542615544784807
+      luna-walk-trimmed_10: -1998091423041171027
+      luna-walk-trimmed_11: 6559995509462007431
+      luna-walk-trimmed_12: 3534849296004958700
+      luna-walk-trimmed_13: 6696079206989653866
+      luna-walk-trimmed_14: -4101778397056493613
+      luna-walk-trimmed_15: 3933559611987873191
+      luna-walk-trimmed_16: -4767553967524222773
+      luna-walk-trimmed_17: 5048692494003174120
+      luna-walk-trimmed_18: -4549304102784574476
+      luna-walk-trimmed_19: -6360231821753171186
+      luna-walk-trimmed_2: -9024829303277542971
+      luna-walk-trimmed_3: -9164282380855046360
+      luna-walk-trimmed_4: 4610210092465727681
+      luna-walk-trimmed_5: -918058011916989396
+      luna-walk-trimmed_6: -6418257539439437242
+      luna-walk-trimmed_7: 3201624830994948962
+      luna-walk-trimmed_8: 3233867817943087824
+      luna-walk-trimmed_9: -6568087843088826473
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

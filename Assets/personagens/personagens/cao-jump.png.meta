@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: aec5f95a7cdb815468758894d2315b46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3766463214403979823
+    second: cao-jump_0
+  - first:
+      213: 2601678647745711914
+    second: cao-jump_1
+  - first:
+      213: -873153570148960444
+    second: cao-jump_2
+  - first:
+      213: 455067548004012428
+    second: cao-jump_3
+  - first:
+      213: 3679651906913307072
+    second: cao-jump_4
+  - first:
+      213: 3077864567959670309
+    second: cao-jump_5
+  - first:
+      213: -3335897985690099564
+    second: cao-jump_6
+  - first:
+      213: -6592669890015758924
+    second: cao-jump_7
+  - first:
+      213: -6303702815610325885
+    second: cao-jump_8
+  - first:
+      213: 1929675712672337441
+    second: cao-jump_9
+  - first:
+      213: 5380704535098454804
+    second: cao-jump_10
+  - first:
+      213: -3565439374752640722
+    second: cao-jump_11
+  - first:
+      213: -2364662550462809722
+    second: cao-jump_12
+  - first:
+      213: 6739204490553572424
+    second: cao-jump_13
+  - first:
+      213: -1412166458394869086
+    second: cao-jump_14
+  - first:
+      213: -6627077400105012649
+    second: cao-jump_15
+  - first:
+      213: 5448047021258787692
+    second: cao-jump_16
+  - first:
+      213: 231075854654232636
+    second: cao-jump_17
+  - first:
+      213: -2032518352993843113
+    second: cao-jump_18
+  - first:
+      213: -6621460877640110403
+    second: cao-jump_19
+  - first:
+      213: -5984640442441287815
+    second: cao-jump_20
+  - first:
+      213: -8153379290578788860
+    second: cao-jump_21
+  - first:
+      213: 2624200249705334715
+    second: cao-jump_22
+  - first:
+      213: 6295773801803886698
+    second: cao-jump_23
+  - first:
+      213: 7652051302497402297
+    second: cao-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cao-jump_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1067
+        width: 157
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a0022865a254430800000000000000
+      internalID: 3766463214403979823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1068
+        width: 156
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f0a9222f40b1420800000000000000
+      internalID: 2601678647745711914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_2
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1067
+        width: 155
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44738e0447fe1e3f0800000000000000
+      internalID: -873153570148960444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1067
+        width: 156
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81569b1689b05600800000000000000
+      internalID: 455067548004012428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1067
+        width: 156
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c908a8e9efb01330800000000000000
+      internalID: 3679651906913307072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_5
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 812
+        width: 158
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e4fff6485c6ba20800000000000000
+      internalID: 3077864567959670309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_6
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 822
+        width: 131
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4902004d47284b1d0800000000000000
+      internalID: -3335897985690099564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_7
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 839
+        width: 129
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5723c1aa12284a0800000000000000
+      internalID: -6592669890015758924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_8
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 848
+        width: 136
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384bae900bfb488a0800000000000000
+      internalID: -6303702815610325885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_9
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 854
+        width: 149
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e888936d597ca10800000000000000
+      internalID: 1929675712672337441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 605
+        width: 150
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41370e7344a1caa40800000000000000
+      internalID: 5380704535098454804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_11
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 599
+        width: 149
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e219da777c3058ec0800000000000000
+      internalID: -3565439374752640722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 556
+        width: 170
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689bef950f70f2fd0800000000000000
+      internalID: -2364662550462809722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_13
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 555
+        width: 163
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cb92047c6768d50800000000000000
+      internalID: 6739204490553572424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_14
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 555
+        width: 156
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a207ab861af66ce0800000000000000
+      internalID: -1412166458394869086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 299
+        width: 157
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752b8b36734e704a0800000000000000
+      internalID: -6627077400105012649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_16
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 299
+        width: 156
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b41cd96e95b9b40800000000000000
+      internalID: 5448047021258787692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_17
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 299
+        width: 156
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38d5d8f342f43300800000000000000
+      internalID: 231075854654232636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_18
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 300
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7580752a35b0bc3e0800000000000000
+      internalID: -2032518352993843113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_19
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 299
+        width: 152
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe6d1ee968db14a0800000000000000
+      internalID: -6621460877640110403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_20
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 43
+        width: 150
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977b9dfb93942fca0800000000000000
+      internalID: -5984640442441287815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_21
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 43
+        width: 151
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e5602dbb069de80800000000000000
+      internalID: -8153379290578788860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_22
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 44
+        width: 150
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb78d2739380b6420800000000000000
+      internalID: 2624200249705334715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_23
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 43
+        width: 150
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a603bb29ae41f5750800000000000000
+      internalID: 6295773801803886698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-jump_24
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 43
+        width: 151
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd3c680e1c813a60800000000000000
+      internalID: 7652051302497402297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cao-jump_0: 3766463214403979823
+      cao-jump_1: 2601678647745711914
+      cao-jump_10: 5380704535098454804
+      cao-jump_11: -3565439374752640722
+      cao-jump_12: -2364662550462809722
+      cao-jump_13: 6739204490553572424
+      cao-jump_14: -1412166458394869086
+      cao-jump_15: -6627077400105012649
+      cao-jump_16: 5448047021258787692
+      cao-jump_17: 231075854654232636
+      cao-jump_18: -2032518352993843113
+      cao-jump_19: -6621460877640110403
+      cao-jump_2: -873153570148960444
+      cao-jump_20: -5984640442441287815
+      cao-jump_21: -8153379290578788860
+      cao-jump_22: 2624200249705334715
+      cao-jump_23: 6295773801803886698
+      cao-jump_24: 7652051302497402297
+      cao-jump_3: 455067548004012428
+      cao-jump_4: 3679651906913307072
+      cao-jump_5: 3077864567959670309
+      cao-jump_6: -3335897985690099564
+      cao-jump_7: -6592669890015758924
+      cao-jump_8: -6303702815610325885
+      cao-jump_9: 1929675712672337441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

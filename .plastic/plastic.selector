@@ -1,0 +1,4 @@
+repository "cristais_da_ordem/cristais_da_ordem@4674263296822@cloud"
+  path "/"
+    br "/main"
+    co "/main"

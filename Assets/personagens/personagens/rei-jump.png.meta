@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: a9917a5d69a3b994180b68ca5a575c4e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -899259774507483143
+    second: rei-jump_0
+  - first:
+      213: -7317749346310099809
+    second: rei-jump_1
+  - first:
+      213: -5536778293229139486
+    second: rei-jump_2
+  - first:
+      213: 45702264091755914
+    second: rei-jump_3
+  - first:
+      213: -6857118078225119989
+    second: rei-jump_4
+  - first:
+      213: 365678110587695654
+    second: rei-jump_5
+  - first:
+      213: 6093356127243282532
+    second: rei-jump_6
+  - first:
+      213: -8514844664823470418
+    second: rei-jump_7
+  - first:
+      213: 6323382167371251352
+    second: rei-jump_8
+  - first:
+      213: -3365044019127650065
+    second: rei-jump_9
+  - first:
+      213: 8609566863099862274
+    second: rei-jump_10
+  - first:
+      213: -2376966524867655522
+    second: rei-jump_11
+  - first:
+      213: -3702986477052094044
+    second: rei-jump_12
+  - first:
+      213: 390428995010375237
+    second: rei-jump_13
+  - first:
+      213: -358846836338143229
+    second: rei-jump_14
+  - first:
+      213: -288230543584639054
+    second: rei-jump_15
+  - first:
+      213: -4769961387675411073
+    second: rei-jump_16
+  - first:
+      213: -4710181753095294112
+    second: rei-jump_17
+  - first:
+      213: -5149333665975839982
+    second: rei-jump_18
+  - first:
+      213: 2429337848125455466
+    second: rei-jump_19
+  - first:
+      213: -8439647593717683213
+    second: rei-jump_20
+  - first:
+      213: 7052128995204155914
+    second: rei-jump_21
+  - first:
+      213: 7209782497937613104
+    second: rei-jump_22
+  - first:
+      213: 5404390901421449783
+    second: rei-jump_23
+  - first:
+      213: 453083388155369482
+    second: rei-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rei-jump_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1060
+        width: 161
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fffea3efff2583f0800000000000000
+      internalID: -899259774507483143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1060
+        width: 166
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ce6d99db1227a90800000000000000
+      internalID: -7317749346310099809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1060
+        width: 170
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9cbf73a796923b0800000000000000
+      internalID: -5536778293229139486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_3
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1060
+        width: 174
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85ce9097fd52a000800000000000000
+      internalID: 45702264091755914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_4
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1060
+        width: 174
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b058b7c307f96d0a0800000000000000
+      internalID: -6857118078225119989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_5
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 805
+        width: 171
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62237bbdd46231500800000000000000
+      internalID: 365678110587695654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_6
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 804
+        width: 140
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468294e1d13ff8450800000000000000
+      internalID: 6093356127243282532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_7
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 805
+        width: 132
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6219314e135d980800000000000000
+      internalID: -8514844664823470418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_8
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 814
+        width: 138
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ef339149a21c750800000000000000
+      internalID: 6323382167371251352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_9
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 821
+        width: 142
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8f75a1b46fc41d0800000000000000
+      internalID: -3365044019127650065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 569
+        width: 143
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d9a0152735b7770800000000000000
+      internalID: 8609566863099862274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_11
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 568
+        width: 143
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98c4421a81530fd0800000000000000
+      internalID: -2376966524867655522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_12
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 549
+        width: 148
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a91c3b1b695c9cc0800000000000000
+      internalID: -3702986477052094044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_13
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 548
+        width: 152
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e2b953a151b6500800000000000000
+      internalID: 390428995010375237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_14
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 548
+        width: 153
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300da4f14be150bf0800000000000000
+      internalID: -358846836338143229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_15
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 292
+        width: 154
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7483409dffffbf0800000000000000
+      internalID: -288230543584639054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_16
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 292
+        width: 159
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d1747e361bdcdb0800000000000000
+      internalID: -4769961387675411073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_17
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 292
+        width: 160
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0637a33b6a212aeb0800000000000000
+      internalID: -4710181753095294112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_18
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 292
+        width: 156
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213dc892054e988b0800000000000000
+      internalID: -5149333665975839982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_19
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 292
+        width: 145
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cfde4d6edb6b120800000000000000
+      internalID: 2429337848125455466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_20
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 36
+        width: 141
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb2afa8a3950ea80800000000000000
+      internalID: -8439647593717683213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_21
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 36
+        width: 140
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a406515f13ed160800000000000000
+      internalID: 7052128995204155914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_22
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 36
+        width: 139
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03166699bfa4e0460800000000000000
+      internalID: 7209782497937613104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_23
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 36
+        width: 139
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732249224e0400b40800000000000000
+      internalID: 5404390901421449783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rei-jump_24
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 36
+        width: 139
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0891a4e0fca94600800000000000000
+      internalID: 453083388155369482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rei-jump_0: -899259774507483143
+      rei-jump_1: -7317749346310099809
+      rei-jump_10: 8609566863099862274
+      rei-jump_11: -2376966524867655522
+      rei-jump_12: -3702986477052094044
+      rei-jump_13: 390428995010375237
+      rei-jump_14: -358846836338143229
+      rei-jump_15: -288230543584639054
+      rei-jump_16: -4769961387675411073
+      rei-jump_17: -4710181753095294112
+      rei-jump_18: -5149333665975839982
+      rei-jump_19: 2429337848125455466
+      rei-jump_2: -5536778293229139486
+      rei-jump_20: -8439647593717683213
+      rei-jump_21: 7052128995204155914
+      rei-jump_22: 7209782497937613104
+      rei-jump_23: 5404390901421449783
+      rei-jump_24: 453083388155369482
+      rei-jump_3: 45702264091755914
+      rei-jump_4: -6857118078225119989
+      rei-jump_5: 365678110587695654
+      rei-jump_6: 6093356127243282532
+      rei-jump_7: -8514844664823470418
+      rei-jump_8: 6323382167371251352
+      rei-jump_9: -3365044019127650065
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 6fa004d026db6e54aa89af77ed956128
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5435183443415190511
+    second: cao-walk_0
+  - first:
+      213: 274157756108803810
+    second: cao-walk_1
+  - first:
+      213: 4477895340166009879
+    second: cao-walk_2
+  - first:
+      213: -2491109919691572875
+    second: cao-walk_3
+  - first:
+      213: 2424059069193315278
+    second: cao-walk_4
+  - first:
+      213: 7810666702694788924
+    second: cao-walk_5
+  - first:
+      213: 8276895228371820396
+    second: cao-walk_6
+  - first:
+      213: 3976113339137556271
+    second: cao-walk_7
+  - first:
+      213: -6744088282664974934
+    second: cao-walk_8
+  - first:
+      213: 7922228693592057087
+    second: cao-walk_9
+  - first:
+      213: 3999206624908330504
+    second: cao-walk_10
+  - first:
+      213: 5918897386715113535
+    second: cao-walk_11
+  - first:
+      213: 7363448135812238313
+    second: cao-walk_12
+  - first:
+      213: 1227056538684898333
+    second: cao-walk_13
+  - first:
+      213: -7205374086205914265
+    second: cao-walk_14
+  - first:
+      213: -6333773843185005561
+    second: cao-walk_15
+  - first:
+      213: 476534117057419605
+    second: cao-walk_16
+  - first:
+      213: 5854507647143121738
+    second: cao-walk_17
+  - first:
+      213: 7358236727828701870
+    second: cao-walk_18
+  - first:
+      213: -6010124807659727059
+    second: cao-walk_19
+  - first:
+      213: 4744379496520834602
+    second: cao-walk_20
+  - first:
+      213: -5445032159312422232
+    second: cao-walk_21
+  - first:
+      213: 1012447895517730404
+    second: cao-walk_22
+  - first:
+      213: 6191949726192483760
+    second: cao-walk_23
+  - first:
+      213: -9017024538109342062
+    second: cao-walk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cao-walk_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1065
+        width: 170
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febc8d18b86ad6b40800000000000000
+      internalID: 5435183443415190511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1065
+        width: 170
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee8841d6010ec300800000000000000
+      internalID: 274157756108803810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1066
+        width: 169
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714d8f3461ea42e30800000000000000
+      internalID: 4477895340166009879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_3
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1066
+        width: 167
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579f45cf9bccd6dd0800000000000000
+      internalID: -2491109919691572875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_4
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1066
+        width: 164
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3e4d551ecf3a120800000000000000
+      internalID: 2424059069193315278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_5
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 810
+        width: 161
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f2811cbff056c60800000000000000
+      internalID: 7810666702694788924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_6
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 810
+        width: 160
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f5a3a7b507dd270800000000000000
+      internalID: 8276895228371820396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_7
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 809
+        width: 159
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f7cfdf30efd2730800000000000000
+      internalID: 3976113339137556271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 809
+        width: 159
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa541e9407f2862a0800000000000000
+      internalID: -6744088282664974934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 809
+        width: 165
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff426f6e50961fd60800000000000000
+      internalID: 7922228693592057087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 553
+        width: 168
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806cc059c39008730800000000000000
+      internalID: 3999206624908330504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 553
+        width: 169
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38642540d5242250800000000000000
+      internalID: 5918897386715113535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_12
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 553
+        width: 170
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebc919f019303660800000000000000
+      internalID: 7363448135812238313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_13
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 554
+        width: 168
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c32a3bb61670110800000000000000
+      internalID: 1227056538684898333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 554
+        width: 166
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76344edb17e510c90800000000000000
+      internalID: -7205374086205914265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 298
+        width: 164
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c0c455f3ae918a0800000000000000
+      internalID: -6333773843185005561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_16
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 298
+        width: 159
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559df82314dfc9600800000000000000
+      internalID: 476534117057419605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_17
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 298
+        width: 159
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4316c2cfa36f3150800000000000000
+      internalID: 5854507647143121738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_18
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 297
+        width: 159
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2667f7155bd1660800000000000000
+      internalID: 7358236727828701870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_19
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 297
+        width: 163
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27dda7945fb79ca0800000000000000
+      internalID: -6010124807659727059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_20
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 41
+        width: 166
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e55c9e30c67d140800000000000000
+      internalID: 4744379496520834602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_21
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 41
+        width: 169
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aada91a91c5f64b0800000000000000
+      internalID: -5445032159312422232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_22
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 41
+        width: 170
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4661ded2fffec0e00800000000000000
+      internalID: 1012447895517730404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_23
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 42
+        width: 169
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdb7c838793ee550800000000000000
+      internalID: 6191949726192483760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cao-walk_24
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 42
+        width: 168
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e0303f4f71dd280800000000000000
+      internalID: -9017024538109342062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cao-walk_0: 5435183443415190511
+      cao-walk_1: 274157756108803810
+      cao-walk_10: 3999206624908330504
+      cao-walk_11: 5918897386715113535
+      cao-walk_12: 7363448135812238313
+      cao-walk_13: 1227056538684898333
+      cao-walk_14: -7205374086205914265
+      cao-walk_15: -6333773843185005561
+      cao-walk_16: 476534117057419605
+      cao-walk_17: 5854507647143121738
+      cao-walk_18: 7358236727828701870
+      cao-walk_19: -6010124807659727059
+      cao-walk_2: 4477895340166009879
+      cao-walk_20: 4744379496520834602
+      cao-walk_21: -5445032159312422232
+      cao-walk_22: 1012447895517730404
+      cao-walk_23: 6191949726192483760
+      cao-walk_24: -9017024538109342062
+      cao-walk_3: -2491109919691572875
+      cao-walk_4: 2424059069193315278
+      cao-walk_5: 7810666702694788924
+      cao-walk_6: 8276895228371820396
+      cao-walk_7: 3976113339137556271
+      cao-walk_8: -6744088282664974934
+      cao-walk_9: 7922228693592057087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: d3ed53700cd4b314797887b9ab0ad4be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3961725828539573586
+    second: coelho-jump_0
+  - first:
+      213: 7236030196009907284
+    second: coelho-jump_1
+  - first:
+      213: -8066216220880843432
+    second: coelho-jump_2
+  - first:
+      213: -4699879046414740947
+    second: coelho-jump_3
+  - first:
+      213: 7373670610177022000
+    second: coelho-jump_4
+  - first:
+      213: -1638088234130697505
+    second: coelho-jump_5
+  - first:
+      213: -7963918970945404062
+    second: coelho-jump_6
+  - first:
+      213: 2940231912001941259
+    second: coelho-jump_7
+  - first:
+      213: 3406891173025984092
+    second: coelho-jump_8
+  - first:
+      213: -2209237810598323834
+    second: coelho-jump_9
+  - first:
+      213: -866076405933601945
+    second: coelho-jump_10
+  - first:
+      213: -4090799704569384774
+    second: coelho-jump_11
+  - first:
+      213: -2619565987679939796
+    second: coelho-jump_12
+  - first:
+      213: 1239249334878993794
+    second: coelho-jump_13
+  - first:
+      213: 30092070996896435
+    second: coelho-jump_14
+  - first:
+      213: 8032310112245192152
+    second: coelho-jump_15
+  - first:
+      213: 2374969038194071974
+    second: coelho-jump_16
+  - first:
+      213: -3808799414530425380
+    second: coelho-jump_17
+  - first:
+      213: -8372476144948283354
+    second: coelho-jump_18
+  - first:
+      213: -5923558250659528941
+    second: coelho-jump_19
+  - first:
+      213: -7484556907372242184
+    second: coelho-jump_20
+  - first:
+      213: -6269117428595870620
+    second: coelho-jump_21
+  - first:
+      213: 3623675861264764088
+    second: coelho-jump_22
+  - first:
+      213: 4438202350279230392
+    second: coelho-jump_23
+  - first:
+      213: 5986002574457539014
+    second: coelho-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: coelho-jump_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1072
+        width: 97
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa986c595f1509c0800000000000000
+      internalID: -3961725828539573586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_1
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1072
+        width: 98
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454bb29002b8b6460800000000000000
+      internalID: 7236030196009907284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1072
+        width: 94
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d47e0751b0f0090800000000000000
+      internalID: -8066216220880843432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_3
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1072
+        width: 94
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22d52788eca6ceb0800000000000000
+      internalID: -4699879046414740947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_4
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1092
+        width: 88
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038d6524a5a845660800000000000000
+      internalID: 7373670610177022000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 860
+        width: 87
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd294e51e675449e0800000000000000
+      internalID: -1638088234130697505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_6
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 872
+        width: 93
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2630eccf3e97a7190800000000000000
+      internalID: -7963918970945404062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_7
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 873
+        width: 94
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fa420985dcdc820800000000000000
+      internalID: 2940231912001941259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_8
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 871
+        width: 95
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ea0aca875b74f20800000000000000
+      internalID: 3406891173025984092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_9
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 863
+        width: 95
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689dce29ae53751e0800000000000000
+      internalID: -2209237810598323834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_10
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 595
+        width: 97
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b0bf3f8141bf3f0800000000000000
+      internalID: -866076405933601945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 569
+        width: 96
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab07ed9b75f8a37c0800000000000000
+      internalID: -4090799704569384774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_12
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 560
+        width: 97
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2354aefc9e65abd0800000000000000
+      internalID: -2619565987679939796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_13
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 559
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28df99944b2b23110800000000000000
+      internalID: 1239249334878993794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_14
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 559
+        width: 94
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba63524498ea6000800000000000000
+      internalID: 30092070996896435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_15
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 304
+        width: 95
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d517267d7f787f60800000000000000
+      internalID: 8032310112245192152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_16
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 304
+        width: 93
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9db12d1c595f020800000000000000
+      internalID: 2374969038194071974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_17
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 303
+        width: 88
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddb234cc1d642bc0800000000000000
+      internalID: -3808799414530425380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_18
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 304
+        width: 80
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628fce13e4dfecb80800000000000000
+      internalID: -8372476144948283354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_19
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 303
+        width: 74
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fba17c72b4bcda0800000000000000
+      internalID: -5923558250659528941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_20
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 48
+        width: 72
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa91eac523812890800000000000000
+      internalID: -7484556907372242184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_21
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 48
+        width: 72
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4643555f9ee9ff8a0800000000000000
+      internalID: -6269117428595870620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_22
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 48
+        width: 72
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc08db2ff1e94230800000000000000
+      internalID: 3623675861264764088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_23
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 48
+        width: 72
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b382b1e589a79d30800000000000000
+      internalID: 4438202350279230392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelho-jump_24
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 48
+        width: 72
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c98d1350ad821350800000000000000
+      internalID: 5986002574457539014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      coelho-jump_0: -3961725828539573586
+      coelho-jump_1: 7236030196009907284
+      coelho-jump_10: -866076405933601945
+      coelho-jump_11: -4090799704569384774
+      coelho-jump_12: -2619565987679939796
+      coelho-jump_13: 1239249334878993794
+      coelho-jump_14: 30092070996896435
+      coelho-jump_15: 8032310112245192152
+      coelho-jump_16: 2374969038194071974
+      coelho-jump_17: -3808799414530425380
+      coelho-jump_18: -8372476144948283354
+      coelho-jump_19: -5923558250659528941
+      coelho-jump_2: -8066216220880843432
+      coelho-jump_20: -7484556907372242184
+      coelho-jump_21: -6269117428595870620
+      coelho-jump_22: 3623675861264764088
+      coelho-jump_23: 4438202350279230392
+      coelho-jump_24: 5986002574457539014
+      coelho-jump_3: -4699879046414740947
+      coelho-jump_4: 7373670610177022000
+      coelho-jump_5: -1638088234130697505
+      coelho-jump_6: -7963918970945404062
+      coelho-jump_7: 2940231912001941259
+      coelho-jump_8: 3406891173025984092
+      coelho-jump_9: -2209237810598323834
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

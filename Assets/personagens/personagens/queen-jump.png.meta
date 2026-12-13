@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: a3d13aea4c07ec042901b7c9a884ea7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6574223643115360130
+    second: queen-jump_0
+  - first:
+      213: 1901357988037500815
+    second: queen-jump_1
+  - first:
+      213: -2637110051165511318
+    second: queen-jump_2
+  - first:
+      213: -7466527544066186983
+    second: queen-jump_3
+  - first:
+      213: -749455882657840556
+    second: queen-jump_4
+  - first:
+      213: -774804788748315258
+    second: queen-jump_5
+  - first:
+      213: 113151864736502180
+    second: queen-jump_6
+  - first:
+      213: -6748011930978824210
+    second: queen-jump_7
+  - first:
+      213: 6924462967284091508
+    second: queen-jump_8
+  - first:
+      213: -2358131310549178170
+    second: queen-jump_9
+  - first:
+      213: 6490486438528078734
+    second: queen-jump_10
+  - first:
+      213: -6422436019775916210
+    second: queen-jump_11
+  - first:
+      213: -7716130755723454615
+    second: queen-jump_12
+  - first:
+      213: -2848939063044282546
+    second: queen-jump_13
+  - first:
+      213: 993494165538053373
+    second: queen-jump_14
+  - first:
+      213: -5133338474086592127
+    second: queen-jump_15
+  - first:
+      213: -1329243623624695523
+    second: queen-jump_16
+  - first:
+      213: 5007585547641893483
+    second: queen-jump_17
+  - first:
+      213: -4447937290054268856
+    second: queen-jump_18
+  - first:
+      213: 4456084854928293463
+    second: queen-jump_19
+  - first:
+      213: -2782071570516494312
+    second: queen-jump_20
+  - first:
+      213: -8954240269247624207
+    second: queen-jump_21
+  - first:
+      213: 8625539608844364511
+    second: queen-jump_22
+  - first:
+      213: -1534247713284855355
+    second: queen-jump_23
+  - first:
+      213: -5141958465972035155
+    second: queen-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: queen-jump_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1071
+        width: 144
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f8dd952955c3b50800000000000000
+      internalID: 6574223643115360130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1072
+        width: 148
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f93db240bf26a10800000000000000
+      internalID: 1901357988037500815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1071
+        width: 150
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61eaa6616a176bd0800000000000000
+      internalID: -2637110051165511318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_3
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1072
+        width: 153
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911e34e02c0916890800000000000000
+      internalID: -7466527544066186983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_4
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1071
+        width: 155
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4524a5378d56995f0800000000000000
+      internalID: -749455882657840556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 816
+        width: 155
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685926456275f35f0800000000000000
+      internalID: -774804788748315258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_6
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 820
+        width: 124
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1da4f750ff19100800000000000000
+      internalID: 113151864736502180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_7
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 825
+        width: 138
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefc8e9b6ee3a52a0800000000000000
+      internalID: -6748011930978824210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_8
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 833
+        width: 145
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ac051a162a81060800000000000000
+      internalID: 6924462967284091508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_9
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 839
+        width: 149
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c86df4211c364fd0800000000000000
+      internalID: -2358131310549178170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 587
+        width: 149
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83d4fb1707d21a50800000000000000
+      internalID: 6490486438528078734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_11
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 585
+        width: 147
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e473590b77ceed6a0800000000000000
+      internalID: -6422436019775916210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 560
+        width: 146
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96713a0a5fbcae490800000000000000
+      internalID: -7716130755723454615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_13
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 559
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47e28834098678d0800000000000000
+      internalID: -2848939063044282546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 559
+        width: 150
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc91570ea999cd00800000000000000
+      internalID: 993494165538053373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 303
+        width: 156
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181193cfad7b2c8b0800000000000000
+      internalID: -5133338474086592127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 304
+        width: 148
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11a5e987f39d8de0800000000000000
+      internalID: -1329243623624695523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_17
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 303
+        width: 142
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62339536848e7540800000000000000
+      internalID: 5007585547641893483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_18
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 303
+        width: 137
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8480a13d990c542c0800000000000000
+      internalID: -4447937290054268856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_19
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 303
+        width: 131
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ebff2f09137dd30800000000000000
+      internalID: 4456084854928293463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_20
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 47
+        width: 130
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818b6ab85a81469d0800000000000000
+      internalID: -2782071570516494312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_21
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 47
+        width: 130
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb4ffdaae52cb380800000000000000
+      internalID: -8954240269247624207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_22
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 48
+        width: 130
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaea3df29214b770800000000000000
+      internalID: 8625539608844364511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_23
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 47
+        width: 129
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9633465d145bae0800000000000000
+      internalID: -1534247713284855355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: queen-jump_24
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 48
+        width: 129
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1ace9b40814a8b0800000000000000
+      internalID: -5141958465972035155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      queen-jump_0: 6574223643115360130
+      queen-jump_1: 1901357988037500815
+      queen-jump_10: 6490486438528078734
+      queen-jump_11: -6422436019775916210
+      queen-jump_12: -7716130755723454615
+      queen-jump_13: -2848939063044282546
+      queen-jump_14: 993494165538053373
+      queen-jump_15: -5133338474086592127
+      queen-jump_16: -1329243623624695523
+      queen-jump_17: 5007585547641893483
+      queen-jump_18: -4447937290054268856
+      queen-jump_19: 4456084854928293463
+      queen-jump_2: -2637110051165511318
+      queen-jump_20: -2782071570516494312
+      queen-jump_21: -8954240269247624207
+      queen-jump_22: 8625539608844364511
+      queen-jump_23: -1534247713284855355
+      queen-jump_24: -5141958465972035155
+      queen-jump_3: -7466527544066186983
+      queen-jump_4: -749455882657840556
+      queen-jump_5: -774804788748315258
+      queen-jump_6: 113151864736502180
+      queen-jump_7: -6748011930978824210
+      queen-jump_8: 6924462967284091508
+      queen-jump_9: -2358131310549178170
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

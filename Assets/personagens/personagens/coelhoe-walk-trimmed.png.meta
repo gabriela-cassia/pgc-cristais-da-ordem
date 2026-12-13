@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 8d7175500fb41d14f8bafee7daf78d33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3714938770451607204
+    second: coelhoe-walk-trimmed_0
+  - first:
+      213: 7154365366545726941
+    second: coelhoe-walk-trimmed_1
+  - first:
+      213: -3367286818960363162
+    second: coelhoe-walk-trimmed_2
+  - first:
+      213: -1770495174335318204
+    second: coelhoe-walk-trimmed_3
+  - first:
+      213: -4691028045542096945
+    second: coelhoe-walk-trimmed_4
+  - first:
+      213: 4515541757248239267
+    second: coelhoe-walk-trimmed_5
+  - first:
+      213: -4799548852979827844
+    second: coelhoe-walk-trimmed_6
+  - first:
+      213: -3921917149241308846
+    second: coelhoe-walk-trimmed_7
+  - first:
+      213: -298994898594185643
+    second: coelhoe-walk-trimmed_8
+  - first:
+      213: -3062955861599299983
+    second: coelhoe-walk-trimmed_9
+  - first:
+      213: -3339836830310128689
+    second: coelhoe-walk-trimmed_10
+  - first:
+      213: -4877428732529871342
+    second: coelhoe-walk-trimmed_11
+  - first:
+      213: 8017578619799277672
+    second: coelhoe-walk-trimmed_12
+  - first:
+      213: 9047149310539462042
+    second: coelhoe-walk-trimmed_13
+  - first:
+      213: -5342173903364314293
+    second: coelhoe-walk-trimmed_14
+  - first:
+      213: 8908166397230755571
+    second: coelhoe-walk-trimmed_15
+  - first:
+      213: 1213775422489970572
+    second: coelhoe-walk-trimmed_16
+  - first:
+      213: -7576058486195093762
+    second: coelhoe-walk-trimmed_17
+  - first:
+      213: -6836143260395727772
+    second: coelhoe-walk-trimmed_18
+  - first:
+      213: -5281840793329747481
+    second: coelhoe-walk-trimmed_19
+  - first:
+      213: -4703739405369984719
+    second: coelhoe-walk-trimmed_20
+  - first:
+      213: 4655693926501915586
+    second: coelhoe-walk-trimmed_21
+  - first:
+      213: 6421974046420120357
+    second: coelhoe-walk-trimmed_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1073
+        width: 92
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae281f012d1e8330800000000000000
+      internalID: 3714938770451607204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_1
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1073
+        width: 91
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddb05a3569694360800000000000000
+      internalID: 7154365366545726941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_2
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1072
+        width: 80
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66133039a7ef441d0800000000000000
+      internalID: -3367286818960363162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_3
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1072
+        width: 73
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4473339f400fd67e0800000000000000
+      internalID: -1770495174335318204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_4
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1072
+        width: 72
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf7112c8de16eeb0800000000000000
+      internalID: -4691028045542096945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 817
+        width: 75
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a67939cd4d6aae30800000000000000
+      internalID: 4515541757248239267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_6
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 817
+        width: 92
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bf0005fb3946db0800000000000000
+      internalID: -4799548852979827844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_7
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 817
+        width: 88
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25985f8c12d8299c0800000000000000
+      internalID: -3921917149241308846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_8
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 818
+        width: 78
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55eb3af49b1c9dbf0800000000000000
+      internalID: -298994898594185643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_9
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 818
+        width: 72
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1765ca24fd13e75d0800000000000000
+      internalID: -3062955861599299983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_10
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 562
+        width: 75
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc32999191486a1d0800000000000000
+      internalID: -3339836830310128689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_11
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 561
+        width: 84
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216f544d864ef4cb0800000000000000
+      internalID: -4877428732529871342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 561
+        width: 90
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86017e79649244f60800000000000000
+      internalID: 8017578619799277672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_13
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 561
+        width: 85
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95ff943d5eed8d70800000000000000
+      internalID: 9047149310539462042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_14
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 560
+        width: 73
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bab919329ccd5b0800000000000000
+      internalID: -5342173903364314293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_15
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 304
+        width: 72
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fea20b042a20ab70800000000000000
+      internalID: 8908166397230755571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 304
+        width: 80
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c874d9ed05238d010800000000000000
+      internalID: 1213775422489970572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_17
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 305
+        width: 91
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efef1cc42fe6cd690800000000000000
+      internalID: -7576058486195093762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_18
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 305
+        width: 89
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4649e629ce32121a0800000000000000
+      internalID: -6836143260395727772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_19
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 306
+        width: 75
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b96968c123b6b0800000000000000
+      internalID: -5281840793329747481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 49
+        width: 73
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1393aeaaee5f8beb0800000000000000
+      internalID: -4703739405369984719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_21
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 49
+        width: 75
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb171095f85c9040800000000000000
+      internalID: 4655693926501915586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coelhoe-walk-trimmed_22
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 49
+        width: 85
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52336a1ce5f6f1950800000000000000
+      internalID: 6421974046420120357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      coelhoe-walk-trimmed_0: 3714938770451607204
+      coelhoe-walk-trimmed_1: 7154365366545726941
+      coelhoe-walk-trimmed_10: -3339836830310128689
+      coelhoe-walk-trimmed_11: -4877428732529871342
+      coelhoe-walk-trimmed_12: 8017578619799277672
+      coelhoe-walk-trimmed_13: 9047149310539462042
+      coelhoe-walk-trimmed_14: -5342173903364314293
+      coelhoe-walk-trimmed_15: 8908166397230755571
+      coelhoe-walk-trimmed_16: 1213775422489970572
+      coelhoe-walk-trimmed_17: -7576058486195093762
+      coelhoe-walk-trimmed_18: -6836143260395727772
+      coelhoe-walk-trimmed_19: -5281840793329747481
+      coelhoe-walk-trimmed_2: -3367286818960363162
+      coelhoe-walk-trimmed_20: -4703739405369984719
+      coelhoe-walk-trimmed_21: 4655693926501915586
+      coelhoe-walk-trimmed_22: 6421974046420120357
+      coelhoe-walk-trimmed_3: -1770495174335318204
+      coelhoe-walk-trimmed_4: -4691028045542096945
+      coelhoe-walk-trimmed_5: 4515541757248239267
+      coelhoe-walk-trimmed_6: -4799548852979827844
+      coelhoe-walk-trimmed_7: -3921917149241308846
+      coelhoe-walk-trimmed_8: -298994898594185643
+      coelhoe-walk-trimmed_9: -3062955861599299983
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

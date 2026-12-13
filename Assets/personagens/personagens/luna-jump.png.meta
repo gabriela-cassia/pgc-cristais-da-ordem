@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: dacb9f9df6553364787af639b0ee1c97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1940629909271680187
+    second: luna-jump_0
+  - first:
+      213: -6980099018976353235
+    second: luna-jump_1
+  - first:
+      213: -2305466340872331351
+    second: luna-jump_2
+  - first:
+      213: -5256143647201371684
+    second: luna-jump_3
+  - first:
+      213: -3340171620702370108
+    second: luna-jump_4
+  - first:
+      213: -9114851062474709481
+    second: luna-jump_5
+  - first:
+      213: 1271726907325065247
+    second: luna-jump_6
+  - first:
+      213: 8840901317823059349
+    second: luna-jump_7
+  - first:
+      213: -6040901686613667604
+    second: luna-jump_8
+  - first:
+      213: 8484518824411168329
+    second: luna-jump_9
+  - first:
+      213: -4808517263374833738
+    second: luna-jump_10
+  - first:
+      213: -2422352409881044215
+    second: luna-jump_11
+  - first:
+      213: -118127664558671218
+    second: luna-jump_12
+  - first:
+      213: -6003856604794327269
+    second: luna-jump_13
+  - first:
+      213: -898846201817469812
+    second: luna-jump_14
+  - first:
+      213: -2661201487355199339
+    second: luna-jump_15
+  - first:
+      213: -6404371787475333069
+    second: luna-jump_16
+  - first:
+      213: 345548004439012493
+    second: luna-jump_17
+  - first:
+      213: -6228409183720017480
+    second: luna-jump_18
+  - first:
+      213: 6507006578718467717
+    second: luna-jump_19
+  - first:
+      213: 742228994796671098
+    second: luna-jump_20
+  - first:
+      213: 4255760028673958131
+    second: luna-jump_21
+  - first:
+      213: -2296151729910678608
+    second: luna-jump_22
+  - first:
+      213: 1142977918329177130
+    second: luna-jump_23
+  - first:
+      213: 5518523973683012514
+    second: luna-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: luna-jump_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1066
+        width: 146
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb413aede908eea10800000000000000
+      internalID: 1940629909271680187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1066
+        width: 147
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24acd4ace4b12f90800000000000000
+      internalID: -6980099018976353235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_2
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1066
+        width: 149
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af5faee3965100e0800000000000000
+      internalID: -2305466340872331351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1066
+        width: 150
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9d22c733d6e07b0800000000000000
+      internalID: -5256143647201371684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_4
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1085
+        width: 131
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6c133ab9355a1d0800000000000000
+      internalID: -3340171620702370108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 836
+        width: 114
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7166a90504b818180800000000000000
+      internalID: -9114851062474709481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_6
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 857
+        width: 125
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18aa6262e416a110800000000000000
+      internalID: 1271726907325065247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_7
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 865
+        width: 133
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595502f48e031ba70800000000000000
+      internalID: 8840901317823059349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_8
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 870
+        width: 138
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0955e0ce76a2ca0800000000000000
+      internalID: -6040901686613667604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_9
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 874
+        width: 148
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e742bfae01fb570800000000000000
+      internalID: 8484518824411168329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 609
+        width: 153
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7a53c8607b44db0800000000000000
+      internalID: -4808517263374833738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_11
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 584
+        width: 162
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b9a304153126ed0800000000000000
+      internalID: -2422352409881044215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 554
+        width: 153
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a75d3d3835c5ef0800000000000000
+      internalID: -118127664558671218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_13
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 554
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fe9dc4a340eaca0800000000000000
+      internalID: -6003856604794327269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_14
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 554
+        width: 143
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ce5f84428a683f0800000000000000
+      internalID: -898846201817469812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_15
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 298
+        width: 145
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c37ec853811bd0800000000000000
+      internalID: -2661201487355199339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 298
+        width: 142
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330dff58ac91f17a0800000000000000
+      internalID: -6404371787475333069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_17
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 298
+        width: 136
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84be694412abc400800000000000000
+      internalID: 345548004439012493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_18
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 298
+        width: 130
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b17690d8de3099a0800000000000000
+      internalID: -6228409183720017480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_19
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 298
+        width: 125
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586e4abf1088d4a50800000000000000
+      internalID: 6507006578718467717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_20
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 42
+        width: 125
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70d9d8965dec4a00800000000000000
+      internalID: 742228994796671098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_21
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 42
+        width: 124
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0ea66b23f7f0b30800000000000000
+      internalID: 4255760028673958131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_22
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 42
+        width: 124
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb764cca2e6220e0800000000000000
+      internalID: -2296151729910678608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_23
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 42
+        width: 124
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2440286c5cacdf00800000000000000
+      internalID: 1142977918329177130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: luna-jump_24
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 42
+        width: 124
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a36adfc05cb59c40800000000000000
+      internalID: 5518523973683012514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      luna-jump_0: 1940629909271680187
+      luna-jump_1: -6980099018976353235
+      luna-jump_10: -4808517263374833738
+      luna-jump_11: -2422352409881044215
+      luna-jump_12: -118127664558671218
+      luna-jump_13: -6003856604794327269
+      luna-jump_14: -898846201817469812
+      luna-jump_15: -2661201487355199339
+      luna-jump_16: -6404371787475333069
+      luna-jump_17: 345548004439012493
+      luna-jump_18: -6228409183720017480
+      luna-jump_19: 6507006578718467717
+      luna-jump_2: -2305466340872331351
+      luna-jump_20: 742228994796671098
+      luna-jump_21: 4255760028673958131
+      luna-jump_22: -2296151729910678608
+      luna-jump_23: 1142977918329177130
+      luna-jump_24: 5518523973683012514
+      luna-jump_3: -5256143647201371684
+      luna-jump_4: -3340171620702370108
+      luna-jump_5: -9114851062474709481
+      luna-jump_6: 1271726907325065247
+      luna-jump_7: 8840901317823059349
+      luna-jump_8: -6040901686613667604
+      luna-jump_9: 8484518824411168329
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
